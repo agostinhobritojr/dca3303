@@ -4,6 +4,8 @@
 #include <QBrush>
 #include <QColor>
 #include <cmath>
+#include <QMouseEvent>
+#include <QDebug>
 
 Plotter::Plotter(QWidget *parent)
   : QWidget{parent}
@@ -11,6 +13,8 @@ Plotter::Plotter(QWidget *parent)
   a=1.0, freq=4, teta=0;
   veloc = 0;
   startTimer(50); // tempo em milisegundos
+  // para rastrear o mouse o tempo inteiro
+  setMouseTracking(true);
 }
 
 void Plotter::paintEvent(QPaintEvent *e)
@@ -60,6 +64,18 @@ void Plotter::timerEvent(QTimerEvent *e){
   repaint();
 }
 
+void Plotter::mousePressEvent(QMouseEvent *e){
+ // qDebug() << "pressionou:" << e->pos().x() << e->pos().y();
+  emit mudaX(e->pos().x());
+  emit mudaY(e->pos().y());
+}
+
+void Plotter::mouseMoveEvent(QMouseEvent *e)
+{
+  emit mudaX(e->pos().x());
+  emit mudaY(e->pos().y());
+}
+
 void Plotter::mudaAmplitude(int amp){
   a = amp/100.0;
   repaint();
@@ -67,6 +83,12 @@ void Plotter::mudaAmplitude(int amp){
 
 void Plotter::mudaVelocidade(int vel){
   veloc = vel/100.0;
+}
+
+void Plotter::mudaFrequencia(int fre)
+{
+  freq = fre;
+  repaint();
 }
 
 

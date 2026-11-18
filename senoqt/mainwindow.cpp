@@ -18,9 +18,34 @@ MainWindow::MainWindow(
           SIGNAL(valueChanged(int)),
           ui->widgetPlotter,
           SLOT(mudaVelocidade(int)));
+
+  connect(ui->horizontalSliderFreq,
+          SIGNAL(valueChanged(int)),
+          ui->widgetPlotter,
+          SLOT(mudaFrequencia(int)));
+
+  connect(ui->widgetPlotter,
+          SIGNAL(mudaX(int)),
+          ui->lcdNumberX,
+          SLOT(display(int)));
+
+  connect(ui->widgetPlotter,
+          SIGNAL(mudaY(int)),
+          ui->lcdNumberY,
+          SLOT(display(int)));
+
+  connect(ui->actionMudaCor,
+          SIGNAL(triggered(bool)),
+          this,
+          SLOT(mudaCor()));
+
 }
 
 MainWindow::~MainWindow()
 {
   delete ui;
+}
+
+void MainWindow::mudaCor(){
+  qDebug() << "chamou mudacor\n";
 }

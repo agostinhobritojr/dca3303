@@ -13,11 +13,20 @@ public:
   explicit Plotter(QWidget *parent = nullptr);
   void paintEvent(QPaintEvent *e);
   void timerEvent(QTimerEvent *e);
+  void mousePressEvent(QMouseEvent *e);
+  void mouseMoveEvent(QMouseEvent *e);
 
 public slots:
   void mudaAmplitude(int amp);
   void mudaVelocidade(int vel);
+  void mudaFrequencia(int fre);
 signals:
+  void mudaX(int);
+  void mudaY(int);
 };
 
 #endif // PLOTTER_H
+
+
+
+

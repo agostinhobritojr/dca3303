@@ -15,6 +15,9 @@ class MainWindow : public QMainWindow
   explicit MainWindow(QWidget *parent = nullptr);
   ~MainWindow() override;
 
+  public slots:
+  void mudaCor();
+
   private:
   Ui::MainWindow *ui;
 };
