@@ -1,0 +1,73 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"external/paho.mqtt.cpp/externals/paho.mqtt.c/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 120,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 124,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "share/doc/qtMQTT/samples",
+			"paths" : 
+			[
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/samples/MQTTAsync_publish.c",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/samples/MQTTAsync_publish_time.c",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/samples/MQTTAsync_subscribe.c",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/samples/MQTTClient_publish.c",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/samples/MQTTClient_publish_async.c",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/samples/MQTTClient_subscribe.c",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/samples/paho_c_pub.c",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/samples/paho_c_sub.c",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/samples/paho_cs_pub.c",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/samples/paho_cs_sub.c",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/samples/pubsub_opts.c"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "share/doc/qtMQTT",
+			"paths" : 
+			[
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/CONTRIBUTING.md",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/epl-v20",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/edl-v10",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/README.md",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/notice.html"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "external/paho.mqtt.cpp/externals/paho.mqtt.c",
+		"source" : "external/paho.mqtt.cpp/externals/paho.mqtt.c"
+	}
+}

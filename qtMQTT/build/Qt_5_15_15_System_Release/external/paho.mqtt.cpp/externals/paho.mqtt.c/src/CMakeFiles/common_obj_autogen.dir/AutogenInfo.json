@@ -1,0 +1,336 @@
+{
+	"BUILD_DIR" : "/home/ambj/Dropbox/esp/qtMQTT/build/Qt_5_15_15_System_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/common_obj_autogen",
+	"CMAKE_BINARY_DIR" : "/home/ambj/Dropbox/esp/qtMQTT/build/Qt_5_15_15_System_Release",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/ambj/Dropbox/esp/qtMQTT/build/Qt_5_15_15_System_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src",
+	"CMAKE_EXECUTABLE" : "/opt/Qt/Tools/CMake/bin/cmake",
+	"CMAKE_LIST_FILES" : 
+	[
+		"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeLists.txt",
+		"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/VersionInfo.h.in",
+		"/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/FindOpenSSL.cmake",
+		"/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/FindPkgConfig.cmake",
+		"/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/FindPackageHandleStandardArgs.cmake",
+		"/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/FindPackageMessage.cmake",
+		"/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/FindPackageHandleStandardArgs.cmake",
+		"/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/FindPackageMessage.cmake",
+		"/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/CMakePackageConfigHelpers.cmake",
+		"/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/WriteBasicConfigVersionFile.cmake",
+		"/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/BasicConfigVersion-SameMajorVersion.cmake.in"
+	],
+	"CMAKE_SOURCE_DIR" : "/home/ambj/Dropbox/esp/qtMQTT",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "/home/ambj/Dropbox/esp/qtMQTT/build/Qt_5_15_15_System_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/common_obj_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "common_obj_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64.h",
+			"MU",
+			"EWIEGA46WW/moc_Base64.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Clients.h",
+			"MU",
+			"EWIEGA46WW/moc_Clients.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/LinkedList.h",
+			"MU",
+			"EWIEGA46WW/moc_LinkedList.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Log.h",
+			"MU",
+			"EWIEGA46WW/moc_Log.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTPacket.h",
+			"MU",
+			"EWIEGA46WW/moc_MQTTPacket.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTPacketOut.h",
+			"MU",
+			"EWIEGA46WW/moc_MQTTPacketOut.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTPersistence.h",
+			"MU",
+			"EWIEGA46WW/moc_MQTTPersistence.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTPersistenceDefault.h",
+			"MU",
+			"EWIEGA46WW/moc_MQTTPersistenceDefault.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTProperties.h",
+			"MU",
+			"EWIEGA46WW/moc_MQTTProperties.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTProtocolClient.h",
+			"MU",
+			"EWIEGA46WW/moc_MQTTProtocolClient.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTProtocolOut.h",
+			"MU",
+			"EWIEGA46WW/moc_MQTTProtocolOut.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTReasonCodes.h",
+			"MU",
+			"EWIEGA46WW/moc_MQTTReasonCodes.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTTime.h",
+			"MU",
+			"EWIEGA46WW/moc_MQTTTime.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Messages.h",
+			"MU",
+			"EWIEGA46WW/moc_Messages.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Proxy.h",
+			"MU",
+			"EWIEGA46WW/moc_Proxy.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/SHA1.h",
+			"MU",
+			"EWIEGA46WW/moc_SHA1.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Socket.h",
+			"MU",
+			"EWIEGA46WW/moc_Socket.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/SocketBuffer.h",
+			"MU",
+			"EWIEGA46WW/moc_SocketBuffer.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Thread.h",
+			"MU",
+			"EWIEGA46WW/moc_Thread.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Tree.h",
+			"MU",
+			"EWIEGA46WW/moc_Tree.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/WebSocket.h",
+			"MU",
+			"EWIEGA46WW/moc_WebSocket.cpp",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/utf-8.h",
+			"MU",
+			"EWIEGA46WW/moc_utf-8.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/home/ambj/Dropbox/esp/qtMQTT/build/Qt_5_15_15_System_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/common_obj_autogen/include",
+	"MOC_COMPILATION_FILE" : "/home/ambj/Dropbox/esp/qtMQTT/build/Qt_5_15_15_System_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/common_obj_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"HIGH_PERFORMANCE=1",
+		"PAHO_MQTT_EXPORTS=1",
+		"UNIXSOCK=1",
+		"_GNU_SOURCE"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/usr/include/c++/15",
+		"/usr/include/x86_64-linux-gnu/c++/15",
+		"/usr/include/c++/15/backward",
+		"/usr/lib/gcc/x86_64-linux-gnu/15/include",
+		"/usr/local/include",
+		"/usr/include/x86_64-linux-gnu",
+		"/usr/include"
+	],
+	"MOC_MACRO_NAMES" : 
+	[
+		"Q_OBJECT",
+		"Q_GADGET",
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT",
+		"Q_GADGET_EXPORT",
+		"Q_ENUM_NS"
+	],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/usr/bin/x86_64-linux-gnu-g++",
+		"-dM",
+		"-E",
+		"-c",
+		"/opt/Qt/Tools/CMake/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/home/ambj/Dropbox/esp/qtMQTT/build/Qt_5_15_15_System_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/common_obj_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 4,
+	"PARSE_CACHE_FILE" : "/home/ambj/Dropbox/esp/qtMQTT/build/Qt_5_15_15_System_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_obj_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/usr/lib/qt6/libexec/moc",
+	"QT_UIC_EXECUTABLE" : "/usr/lib/qt6/libexec/uic",
+	"QT_VERSION_MAJOR" : 6,
+	"QT_VERSION_MINOR" : 10,
+	"SETTINGS_FILE" : "/home/ambj/Dropbox/esp/qtMQTT/build/Qt_5_15_15_System_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_obj_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Clients.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/LinkedList.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Log.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTPacket.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTPacketOut.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTPersistence.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTPersistenceDefault.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTProperties.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTProtocolClient.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTProtocolOut.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTReasonCodes.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTTime.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Messages.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Proxy.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/SHA1.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Socket.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/SocketBuffer.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Thread.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Tree.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/WebSocket.c",
+			"MU",
+			null
+		],
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/utf-8.c",
+			"MU",
+			null
+		]
+	],
+	"UIC_OPTIONS" : [],
+	"UIC_SEARCH_PATHS" : [],
+	"UIC_SKIP" : [],
+	"UIC_UI_FILES" : [],
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

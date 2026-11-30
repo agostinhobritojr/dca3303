@@ -1,0 +1,13 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Replacement_for_Desktop_Qt_5_2_1_GCC_64bit-Release/cmake_install.cmake",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Replacement_for_Desktop_Qt_5_2_1_GCC_64bit-Release/external/paho.mqtt.cpp/cmake_install.cmake",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Replacement_for_Desktop_Qt_5_2_1_GCC_64bit-Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/cmake_install.cmake",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Replacement_for_Desktop_Qt_5_2_1_GCC_64bit-Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/cmake_install.cmake",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Replacement_for_Desktop_Qt_5_2_1_GCC_64bit-Release/external/paho.mqtt.cpp/include/mqtt/cmake_install.cmake",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Replacement_for_Desktop_Qt_5_2_1_GCC_64bit-Release/external/paho.mqtt.cpp/src/cmake_install.cmake",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Replacement_for_Desktop_Qt_5_2_1_GCC_64bit-Release/external/paho.mqtt.cpp/cmake/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

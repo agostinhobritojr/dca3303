@@ -1,0 +1,314 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64TestOpenSSL"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"target_link_libraries",
+			"target_compile_definitions",
+			"add_definitions"
+		],
+		"files" : 
+		[
+			"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeLists.txt",
+			"external/paho.mqtt.cpp/externals/paho.mqtt.c/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 420,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 421,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 422,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 78,
+				"parent" : 4
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 73,
+				"parent" : 4
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 76,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"compileDependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "OpenSSL::SSL::@2273bff4b9b92508415d"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "OpenSSL::Crypto::@2273bff4b9b92508415d"
+		}
+	],
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-O3 -DNDEBUG -fdiagnostics-color=always   -fvisibility=hidden"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 3,
+					"define" : "BASE64_TEST"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "HIGH_PERFORMANCE=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "OPENSSL=1"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "UNIXSOCK=1"
+				},
+				{
+					"backtrace" : 7,
+					"define" : "_GNU_SOURCE"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 0,
+					"path" : "/home/ambj/Dropbox/esp/qtMQTT/build/Replacement_for_Desktop_Qt_5_2_1_GCC_64bit-Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64TestOpenSSL_autogen/include"
+				}
+			],
+			"language" : "CXX",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-O3 -DNDEBUG -std=gnu99 -fdiagnostics-color=always   -fvisibility=hidden"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 3,
+					"define" : "BASE64_TEST"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "HIGH_PERFORMANCE=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "OPENSSL=1"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "UNIXSOCK=1"
+				},
+				{
+					"backtrace" : 7,
+					"define" : "_GNU_SOURCE"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 0,
+					"path" : "/home/ambj/Dropbox/esp/qtMQTT/build/Replacement_for_Desktop_Qt_5_2_1_GCC_64bit-Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64TestOpenSSL_autogen/include"
+				}
+			],
+			"language" : "C",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					1
+				],
+				"standard" : "99"
+			},
+			"sourceIndexes" : 
+			[
+				1
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"id" : "Base64TestOpenSSL_autogen_timestamp_deps::@b07d88f634d6a9c56046"
+		},
+		{
+			"backtrace" : 0,
+			"id" : "Base64TestOpenSSL_autogen::@b07d88f634d6a9c56046"
+		}
+	],
+	"id" : "Base64TestOpenSSL::@b07d88f634d6a9c56046",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-O3 -DNDEBUG",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libssl.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libcrypto.so",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"linkLibraries" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "OpenSSL::SSL::@2273bff4b9b92508415d"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "OpenSSL::Crypto::@2273bff4b9b92508415d"
+		}
+	],
+	"name" : "Base64TestOpenSSL",
+	"nameOnDisk" : "Base64TestOpenSSL",
+	"orderDependencies" : 
+	[
+		{
+			"id" : "Qt6::moc::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "Qt6::uic::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "Base64TestOpenSSL_autogen_timestamp_deps::@b07d88f634d6a9c56046"
+		},
+		{
+			"backtrace" : 0,
+			"id" : "Base64TestOpenSSL_autogen::@b07d88f634d6a9c56046"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src",
+		"source" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files\\Generated",
+			"sourceIndexes" : 
+			[
+				0,
+				3
+			]
+		},
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				1
+			]
+		},
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				2
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				4
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Replacement_for_Desktop_Qt_5_2_1_GCC_64bit-Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64TestOpenSSL_autogen/mocs_compilation.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Replacement_for_Desktop_Qt_5_2_1_GCC_64bit-Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64TestOpenSSL_autogen/timestamp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Replacement_for_Desktop_Qt_5_2_1_GCC_64bit-Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64TestOpenSSL_autogen/timestamp.rule",
+			"sourceGroupIndex" : 3
+		}
+	],
+	"type" : "EXECUTABLE"
+}

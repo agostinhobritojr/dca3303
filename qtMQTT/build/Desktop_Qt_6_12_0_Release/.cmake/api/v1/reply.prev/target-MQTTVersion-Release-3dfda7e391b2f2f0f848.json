@@ -1,0 +1,321 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTVersion"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"install",
+			"target_link_libraries",
+			"add_definitions",
+			"target_compile_definitions"
+		],
+		"files" : 
+		[
+			"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeLists.txt",
+			"external/paho.mqtt.cpp/externals/paho.mqtt.c/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 94,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 161,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 120,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 78,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 95,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 73,
+				"parent" : 4
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 76,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-O3 -DNDEBUG -fdiagnostics-color=always   -fvisibility=hidden"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 5,
+					"define" : "HIGH_PERFORMANCE=1"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "PAHO_MQTT_IMPORTS=1"
+				},
+				{
+					"backtrace" : 7,
+					"define" : "UNIXSOCK=1"
+				},
+				{
+					"backtrace" : 8,
+					"define" : "_GNU_SOURCE"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 0,
+					"path" : "/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTVersion_autogen/include"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src"
+				}
+			],
+			"language" : "CXX",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-O3 -DNDEBUG -std=gnu99 -fdiagnostics-color=always   -fvisibility=hidden"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 5,
+					"define" : "HIGH_PERFORMANCE=1"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "PAHO_MQTT_IMPORTS=1"
+				},
+				{
+					"backtrace" : 7,
+					"define" : "UNIXSOCK=1"
+				},
+				{
+					"backtrace" : 8,
+					"define" : "_GNU_SOURCE"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 0,
+					"path" : "/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTVersion_autogen/include"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src"
+				}
+			],
+			"language" : "C",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					1
+				],
+				"standard" : "99"
+			},
+			"sourceIndexes" : 
+			[
+				1
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "paho-mqtt3c::@b07d88f634d6a9c56046"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "paho-mqtt3a::@b07d88f634d6a9c56046"
+		},
+		{
+			"id" : "MQTTVersion_autogen_timestamp_deps::@b07d88f634d6a9c56046"
+		},
+		{
+			"backtrace" : 0,
+			"id" : "MQTTVersion_autogen::@b07d88f634d6a9c56046"
+		}
+	],
+	"id" : "MQTTVersion::@b07d88f634d6a9c56046",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 2,
+				"path" : "bin"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "/tmp"
+		}
+	},
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-O3 -DNDEBUG",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-Wl,-rpath,/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src:",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src/libpaho-mqtt3a.so.1.3.16",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src/libpaho-mqtt3c.so.1.3.16",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-lc",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-ldl",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-lpthread",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-lrt",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-lanl",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "MQTTVersion",
+	"nameOnDisk" : "MQTTVersion",
+	"paths" : 
+	{
+		"build" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src",
+		"source" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files\\Generated",
+			"sourceIndexes" : 
+			[
+				0,
+				2
+			]
+		},
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				1
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				3
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTVersion_autogen/mocs_compilation.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTVersion.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTVersion_autogen/timestamp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTVersion_autogen/timestamp.rule",
+			"sourceGroupIndex" : 2
+		}
+	],
+	"type" : "EXECUTABLE"
+}

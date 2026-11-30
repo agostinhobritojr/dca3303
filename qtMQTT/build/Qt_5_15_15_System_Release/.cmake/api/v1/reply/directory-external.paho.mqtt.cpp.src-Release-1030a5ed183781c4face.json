@@ -1,0 +1,60 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"external/paho.mqtt.cpp/src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 156,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"external/paho.mqtt.cpp/src/libpaho-mqttpp3.so.1.6.0",
+				"external/paho.mqtt.cpp/src/libpaho-mqttpp3.so.1"
+			],
+			"targetId" : "paho-mqttpp3-shared::@297161c43b1f68de3788",
+			"targetIndex" : 33,
+			"targetInstallNamelink" : "skip",
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"external/paho.mqtt.cpp/src/libpaho-mqttpp3.so"
+			],
+			"targetId" : "paho-mqttpp3-shared::@297161c43b1f68de3788",
+			"targetIndex" : 33,
+			"targetInstallNamelink" : "only",
+			"type" : "target"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "external/paho.mqtt.cpp/src",
+		"source" : "external/paho.mqtt.cpp/src"
+	}
+}

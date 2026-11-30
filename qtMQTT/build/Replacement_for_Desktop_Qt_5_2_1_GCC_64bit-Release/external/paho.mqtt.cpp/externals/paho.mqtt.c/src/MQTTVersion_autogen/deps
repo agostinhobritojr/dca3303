@@ -1,0 +1,12 @@
+MQTTVersion_autogen/timestamp: \
+	/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeLists.txt \
+	/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTVersion.c \
+	/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/VersionInfo.h.in \
+	/usr/share/cmake-4.2/Modules/BasicConfigVersion-SameMajorVersion.cmake.in \
+	/usr/share/cmake-4.2/Modules/CMakePackageConfigHelpers.cmake \
+	/usr/share/cmake-4.2/Modules/FindOpenSSL.cmake \
+	/usr/share/cmake-4.2/Modules/FindPackageHandleStandardArgs.cmake \
+	/usr/share/cmake-4.2/Modules/FindPackageMessage.cmake \
+	/usr/share/cmake-4.2/Modules/FindPkgConfig.cmake \
+	/usr/share/cmake-4.2/Modules/WriteBasicConfigVersionFile.cmake \
+	/usr/bin/cmake

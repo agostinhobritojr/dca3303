@@ -1,0 +1,520 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src/libpaho-mqtt3cs.so"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"install",
+			"target_link_libraries",
+			"add_definitions",
+			"set_target_properties",
+			"target_include_directories"
+		],
+		"files" : 
+		[
+			"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeLists.txt",
+			"external/paho.mqtt.cpp/externals/paho.mqtt.c/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 254,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 305,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 299,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 78,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 269,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 73,
+				"parent" : 4
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 76,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 292,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-O3 -DNDEBUG -fPIC -fdiagnostics-color=always   -fvisibility=hidden"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 5,
+					"define" : "HIGH_PERFORMANCE=1"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "OPENSSL=1"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "PAHO_MQTT_EXPORTS=1"
+				},
+				{
+					"backtrace" : 7,
+					"define" : "UNIXSOCK=1"
+				},
+				{
+					"backtrace" : 8,
+					"define" : "_GNU_SOURCE"
+				},
+				{
+					"define" : "paho_mqtt3cs_EXPORTS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 0,
+					"path" : "/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/paho-mqtt3cs_autogen/include"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release"
+				}
+			],
+			"language" : "CXX",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-O3 -DNDEBUG -std=gnu99 -fPIC -fdiagnostics-color=always   -fvisibility=hidden"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 5,
+					"define" : "HIGH_PERFORMANCE=1"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "OPENSSL=1"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "PAHO_MQTT_EXPORTS=1"
+				},
+				{
+					"backtrace" : 7,
+					"define" : "UNIXSOCK=1"
+				},
+				{
+					"backtrace" : 8,
+					"define" : "_GNU_SOURCE"
+				},
+				{
+					"define" : "paho_mqtt3cs_EXPORTS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 0,
+					"path" : "/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/paho-mqtt3cs_autogen/include"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release"
+				}
+			],
+			"language" : "C",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					1
+				],
+				"standard" : "99"
+			},
+			"sourceIndexes" : 
+			[
+				24,
+				25
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"id" : "common_ssl_obj::@b07d88f634d6a9c56046"
+		},
+		{
+			"id" : "paho-mqtt3cs_autogen_timestamp_deps::@b07d88f634d6a9c56046"
+		},
+		{
+			"backtrace" : 0,
+			"id" : "paho-mqtt3cs_autogen::@b07d88f634d6a9c56046"
+		}
+	],
+	"id" : "paho-mqtt3cs::@b07d88f634d6a9c56046",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 2,
+				"path" : "lib"
+			},
+			{
+				"backtrace" : 2,
+				"path" : "lib"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "/tmp"
+		}
+	},
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-Wl,-init,MQTTClient_init",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-Wl,-rpath,::::::::::::::::::::::",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libssl.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libcrypto.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-lc",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-ldl",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-lpthread",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-lrt",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-lanl",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "paho-mqtt3cs",
+	"nameOnDisk" : "libpaho-mqtt3cs.so",
+	"paths" : 
+	{
+		"build" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src",
+		"source" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files\\Generated",
+			"sourceIndexes" : 
+			[
+				0,
+				26
+			]
+		},
+		{
+			"name" : "Object Libraries",
+			"sourceIndexes" : 
+			[
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23
+			]
+		},
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				24,
+				25
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				27
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/paho-mqtt3cs_autogen/mocs_compilation.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/common_ssl_obj_autogen/mocs_compilation.cpp.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/MQTTTime.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/MQTTProtocolClient.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/Clients.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/utf-8.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/MQTTPacket.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/MQTTPacketOut.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/Messages.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/Tree.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/Socket.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/Log.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/MQTTPersistence.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/Thread.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/MQTTProtocolOut.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/MQTTPersistenceDefault.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/SocketBuffer.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/LinkedList.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/MQTTProperties.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/MQTTReasonCodes.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/Base64.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/SHA1.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/WebSocket.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/common_ssl_obj.dir/Proxy.c.o",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTClient.c",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src/SSLSocket.c",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/paho-mqtt3cs_autogen/timestamp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/paho-mqtt3cs_autogen/timestamp.rule",
+			"sourceGroupIndex" : 3
+		}
+	],
+	"type" : "SHARED_LIBRARY"
+}

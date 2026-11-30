@@ -1,0 +1,81 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"external/paho.mqtt.cpp/cmake/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 36,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 42,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib/cmake/PahoMqttCpp",
+			"exportName" : "PahoMqttCpp",
+			"exportTargets" : 
+			[
+				{
+					"id" : "paho-mqtt3a::@b07d88f634d6a9c56046",
+					"index" : 21
+				},
+				{
+					"id" : "paho-mqtt3as::@b07d88f634d6a9c56046",
+					"index" : 24
+				},
+				{
+					"id" : "paho-mqttpp3-shared::@297161c43b1f68de3788",
+					"index" : 33
+				}
+			],
+			"paths" : 
+			[
+				"external/paho.mqtt.cpp/cmake/CMakeFiles/Export/2f8db2002028628991436abbf2d5035d/PahoMqttCppTargets.cmake"
+			],
+			"type" : "export"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "lib/cmake/PahoMqttCpp",
+			"paths" : 
+			[
+				"build/Replacement_for_Desktop_Qt_5_2_1_GCC_64bit-Release/external/paho.mqtt.cpp/cmake/PahoMqttCppConfig.cmake",
+				"build/Replacement_for_Desktop_Qt_5_2_1_GCC_64bit-Release/external/paho.mqtt.cpp/cmake/PahoMqttCppConfigVersion.cmake"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "external/paho.mqtt.cpp/cmake",
+		"source" : "external/paho.mqtt.cpp/cmake"
+	}
+}

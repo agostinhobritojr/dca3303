@@ -1,0 +1,530 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-9a241d721cad160f6180.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						36,
+						37,
+						38
+					]
+				},
+				{
+					"build" : "external/paho.mqtt.cpp",
+					"childIndexes" : 
+					[
+						2,
+						4,
+						5,
+						6
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-external.paho.mqtt.cpp-Release-3873a0bccf3d9715bd77.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "external/paho.mqtt.cpp"
+				},
+				{
+					"build" : "external/paho.mqtt.cpp/externals/paho.mqtt.c",
+					"childIndexes" : 
+					[
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-external.paho.mqtt.cpp.externals.paho.mqtt.c-Release-c4461c0dd3515e734189.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 2,
+					"source" : "external/paho.mqtt.cpp/externals/paho.mqtt.c"
+				},
+				{
+					"build" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-external.paho.mqtt.cpp.externals.paho.mqtt.c.src-Release-814e670669590277f028.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 2,
+					"source" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32
+					]
+				},
+				{
+					"build" : "external/paho.mqtt.cpp/include/mqtt",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-external.paho.mqtt.cpp.include.mqtt-Release-dfff78dc3b6c3027bf84.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "external/paho.mqtt.cpp/include/mqtt"
+				},
+				{
+					"build" : "external/paho.mqtt.cpp/src",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-external.paho.mqtt.cpp.src-Release-1030a5ed183781c4face.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "external/paho.mqtt.cpp/src",
+					"targetIndexes" : 
+					[
+						33,
+						34,
+						35
+					]
+				},
+				{
+					"build" : "external/paho.mqtt.cpp/cmake",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-external.paho.mqtt.cpp.cmake-Release-6ed13ff23207039d0e00.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "external/paho.mqtt.cpp/cmake"
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "qtMQTT",
+					"targetIndexes" : 
+					[
+						36,
+						37,
+						38
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						2
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						4,
+						5,
+						6
+					],
+					"name" : "PahoMqttCpp",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						33,
+						34,
+						35
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2,
+						3
+					],
+					"name" : "Eclipse Paho C",
+					"parentIndex" : 1,
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 3,
+					"id" : "Base64Test::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-Base64Test-Release-193b239f5e6abd2d3068.json",
+					"name" : "Base64Test",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "Base64TestOpenSSL::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-Base64TestOpenSSL-Release-b0c9156f73bcc26ab27f.json",
+					"name" : "Base64TestOpenSSL",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "Base64TestOpenSSL_autogen::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-Base64TestOpenSSL_autogen-Release-fea976c0cccc095a199b.json",
+					"name" : "Base64TestOpenSSL_autogen",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "Base64TestOpenSSL_autogen_timestamp_deps::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-Base64TestOpenSSL_autogen_timestamp_deps-Release-2ae6e9c1c60b1b86d448.json",
+					"name" : "Base64TestOpenSSL_autogen_timestamp_deps",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "Base64Test_autogen::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-Base64Test_autogen-Release-c00a5cff46947c5abe7f.json",
+					"name" : "Base64Test_autogen",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "Base64Test_autogen_timestamp_deps::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-Base64Test_autogen_timestamp_deps-Release-54c045130b733d27b7c7.json",
+					"name" : "Base64Test_autogen_timestamp_deps",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "MQTTVersion::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-MQTTVersion-Release-c34a710517a66c1a509b.json",
+					"name" : "MQTTVersion",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "MQTTVersion_autogen::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-MQTTVersion_autogen-Release-7582f745a00379e52137.json",
+					"name" : "MQTTVersion_autogen",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "MQTTVersion_autogen_timestamp_deps::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-MQTTVersion_autogen_timestamp_deps-Release-c5e561fc610eca0d5697.json",
+					"name" : "MQTTVersion_autogen_timestamp_deps",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "Sha1Test::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-Sha1Test-Release-219830ea4f780c703801.json",
+					"name" : "Sha1Test",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "Sha1TestOpenSSL::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-Sha1TestOpenSSL-Release-b7172f69f7bc827e0e69.json",
+					"name" : "Sha1TestOpenSSL",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "Sha1TestOpenSSL_autogen::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-Sha1TestOpenSSL_autogen-Release-2b66ab16c7fa55dfee73.json",
+					"name" : "Sha1TestOpenSSL_autogen",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "Sha1TestOpenSSL_autogen_timestamp_deps::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-Sha1TestOpenSSL_autogen_timestamp_deps-Release-41187c885991b7231204.json",
+					"name" : "Sha1TestOpenSSL_autogen_timestamp_deps",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "Sha1Test_autogen::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-Sha1Test_autogen-Release-ca9ba489aa24535c92f3.json",
+					"name" : "Sha1Test_autogen",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "Sha1Test_autogen_timestamp_deps::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-Sha1Test_autogen_timestamp_deps-Release-310f3c4d0017157cfa78.json",
+					"name" : "Sha1Test_autogen_timestamp_deps",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "common_obj::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-common_obj-Release-0d0d25228bf00a9eaab9.json",
+					"name" : "common_obj",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "common_obj_autogen::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-common_obj_autogen-Release-015d5fdabc971f7a8d5e.json",
+					"name" : "common_obj_autogen",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "common_obj_autogen_timestamp_deps::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-common_obj_autogen_timestamp_deps-Release-04fdc133d5a3684d3db5.json",
+					"name" : "common_obj_autogen_timestamp_deps",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "common_ssl_obj::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-common_ssl_obj-Release-bc297a140ae182325e5b.json",
+					"name" : "common_ssl_obj",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "common_ssl_obj_autogen::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-common_ssl_obj_autogen-Release-ad0eb5c64e86d3a680b8.json",
+					"name" : "common_ssl_obj_autogen",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "common_ssl_obj_autogen_timestamp_deps::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-common_ssl_obj_autogen_timestamp_deps-Release-43330786a2ecdd3a094d.json",
+					"name" : "common_ssl_obj_autogen_timestamp_deps",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "paho-mqtt3a::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-paho-mqtt3a-Release-acf08ea4d0eeb73fc13e.json",
+					"name" : "paho-mqtt3a",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "paho-mqtt3a_autogen::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-paho-mqtt3a_autogen-Release-e93b9254359fee8b9a7f.json",
+					"name" : "paho-mqtt3a_autogen",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "paho-mqtt3a_autogen_timestamp_deps::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-paho-mqtt3a_autogen_timestamp_deps-Release-697b4bee773373f048e5.json",
+					"name" : "paho-mqtt3a_autogen_timestamp_deps",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "paho-mqtt3as::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-paho-mqtt3as-Release-a0538c541ef393b3c9ea.json",
+					"name" : "paho-mqtt3as",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "paho-mqtt3as_autogen::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-paho-mqtt3as_autogen-Release-8fbecf9b59be9d94c092.json",
+					"name" : "paho-mqtt3as_autogen",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "paho-mqtt3as_autogen_timestamp_deps::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-paho-mqtt3as_autogen_timestamp_deps-Release-c01e95d2af3878f6f1bd.json",
+					"name" : "paho-mqtt3as_autogen_timestamp_deps",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "paho-mqtt3c::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-paho-mqtt3c-Release-12ea9ddb95257f033b0a.json",
+					"name" : "paho-mqtt3c",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "paho-mqtt3c_autogen::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-paho-mqtt3c_autogen-Release-2d5c4654b3cc08e7681c.json",
+					"name" : "paho-mqtt3c_autogen",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "paho-mqtt3c_autogen_timestamp_deps::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-paho-mqtt3c_autogen_timestamp_deps-Release-0e2c15af381472837b5f.json",
+					"name" : "paho-mqtt3c_autogen_timestamp_deps",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "paho-mqtt3cs::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-paho-mqtt3cs-Release-5e7ed186277f255dd593.json",
+					"name" : "paho-mqtt3cs",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "paho-mqtt3cs_autogen::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-paho-mqtt3cs_autogen-Release-16e899d7cbb102fbd6c5.json",
+					"name" : "paho-mqtt3cs_autogen",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "paho-mqtt3cs_autogen_timestamp_deps::@b07d88f634d6a9c56046",
+					"jsonFile" : "target-paho-mqtt3cs_autogen_timestamp_deps-Release-cf992bef7cc452c91a40.json",
+					"name" : "paho-mqtt3cs_autogen_timestamp_deps",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "paho-mqttpp3-shared::@297161c43b1f68de3788",
+					"jsonFile" : "target-paho-mqttpp3-shared-Release-7e56ad11a8728119eeb1.json",
+					"name" : "paho-mqttpp3-shared",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "paho-mqttpp3-shared_autogen::@297161c43b1f68de3788",
+					"jsonFile" : "target-paho-mqttpp3-shared_autogen-Release-3a9c1e91d44b62da4ceb.json",
+					"name" : "paho-mqttpp3-shared_autogen",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "paho-mqttpp3-shared_autogen_timestamp_deps::@297161c43b1f68de3788",
+					"jsonFile" : "target-paho-mqttpp3-shared_autogen_timestamp_deps-Release-048195858cb02eedfb42.json",
+					"name" : "paho-mqttpp3-shared_autogen_timestamp_deps",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "qtMQTT::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-qtMQTT-Release-2efd20c6064e13e7ab2f.json",
+					"name" : "qtMQTT",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "qtMQTT_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-qtMQTT_autogen-Release-a0773bc6376420016842.json",
+					"name" : "qtMQTT_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "qtMQTT_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-qtMQTT_autogen_timestamp_deps-Release-537f20bb54e23e3aab91.json",
+					"name" : "qtMQTT_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ambj/Dropbox/esp/qtMQTT/build/Qt_5_15_15_System_Release",
+		"source" : "/home/ambj/Dropbox/esp/qtMQTT"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

@@ -1,0 +1,72 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"external/paho.mqtt.cpp/include/mqtt/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 18,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "include/mqtt",
+			"paths" : 
+			[
+				"external/paho.mqtt.cpp/include/mqtt/async_client.h",
+				"external/paho.mqtt.cpp/include/mqtt/buffer_ref.h",
+				"external/paho.mqtt.cpp/include/mqtt/buffer_view.h",
+				"external/paho.mqtt.cpp/include/mqtt/callback.h",
+				"external/paho.mqtt.cpp/include/mqtt/client.h",
+				"external/paho.mqtt.cpp/include/mqtt/connect_options.h",
+				"external/paho.mqtt.cpp/include/mqtt/create_options.h",
+				"external/paho.mqtt.cpp/include/mqtt/delivery_token.h",
+				"external/paho.mqtt.cpp/include/mqtt/disconnect_options.h",
+				"external/paho.mqtt.cpp/include/mqtt/event.h",
+				"external/paho.mqtt.cpp/include/mqtt/exception.h",
+				"external/paho.mqtt.cpp/include/mqtt/export.h",
+				"external/paho.mqtt.cpp/include/mqtt/iaction_listener.h",
+				"external/paho.mqtt.cpp/include/mqtt/iasync_client.h",
+				"external/paho.mqtt.cpp/include/mqtt/iclient_persistence.h",
+				"external/paho.mqtt.cpp/include/mqtt/message.h",
+				"external/paho.mqtt.cpp/include/mqtt/platform.h",
+				"external/paho.mqtt.cpp/include/mqtt/properties.h",
+				"external/paho.mqtt.cpp/include/mqtt/reason_code.h",
+				"external/paho.mqtt.cpp/include/mqtt/response_options.h",
+				"external/paho.mqtt.cpp/include/mqtt/server_response.h",
+				"external/paho.mqtt.cpp/include/mqtt/ssl_options.h",
+				"external/paho.mqtt.cpp/include/mqtt/string_collection.h",
+				"external/paho.mqtt.cpp/include/mqtt/subscribe_options.h",
+				"external/paho.mqtt.cpp/include/mqtt/thread_queue.h",
+				"external/paho.mqtt.cpp/include/mqtt/token.h",
+				"external/paho.mqtt.cpp/include/mqtt/topic_matcher.h",
+				"external/paho.mqtt.cpp/include/mqtt/topic.h",
+				"external/paho.mqtt.cpp/include/mqtt/types.h",
+				"external/paho.mqtt.cpp/include/mqtt/will_options.h"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "external/paho.mqtt.cpp/include/mqtt",
+		"source" : "external/paho.mqtt.cpp/include/mqtt"
+	}
+}

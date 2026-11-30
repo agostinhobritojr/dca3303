@@ -1,0 +1,106 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"external/paho.mqtt.cpp/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 98,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 150,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/libpaho-mqtt3a.so.1.3.16",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/libpaho-mqtt3a.so.1"
+			],
+			"targetId" : "paho-mqtt3a::@b07d88f634d6a9c56046",
+			"targetIndex" : 21,
+			"targetInstallNamelink" : "skip",
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/libpaho-mqtt3a.so"
+			],
+			"targetId" : "paho-mqtt3a::@b07d88f634d6a9c56046",
+			"targetIndex" : 21,
+			"targetInstallNamelink" : "only",
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/libpaho-mqtt3as.so.1.3.16",
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/libpaho-mqtt3as.so.1"
+			],
+			"targetId" : "paho-mqtt3as::@b07d88f634d6a9c56046",
+			"targetIndex" : 24,
+			"targetInstallNamelink" : "skip",
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/libpaho-mqtt3as.so"
+			],
+			"targetId" : "paho-mqtt3as::@b07d88f634d6a9c56046",
+			"targetIndex" : 24,
+			"targetInstallNamelink" : "only",
+			"type" : "target"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "include",
+			"paths" : 
+			[
+				{
+					"from" : "build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/generated/include",
+					"to" : "."
+				}
+			],
+			"type" : "directory"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "external/paho.mqtt.cpp",
+		"source" : "external/paho.mqtt.cpp"
+	}
+}

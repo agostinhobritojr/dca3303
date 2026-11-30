@@ -13,7 +13,7 @@ void foo(std::string s) {
   int res = 0;
   while (1) {
     // para testar sem bloqueio comente a linha seguinte
-    // mtx.lock();
+    mtx.lock();
     {  // bloqueia o mutex ateh o unlock
       global = 1;
       std::this_thread::sleep_for(std::chrono::milliseconds(100));
@@ -26,7 +26,7 @@ void foo(std::string s) {
       global = 0;
       // para testar sem bloqueio comente a linha seguinte
     }
-    //  mtx.unlock();  // desbloqueia o mutex
+    mtx.unlock();  // desbloqueia o mutex
 
     res = std::rand() % 10;
     if (res == 0) {

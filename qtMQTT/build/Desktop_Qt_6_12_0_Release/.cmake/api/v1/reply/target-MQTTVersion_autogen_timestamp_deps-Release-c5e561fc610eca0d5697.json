@@ -1,0 +1,42 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 0,
+			"id" : "paho-mqtt3c::@b07d88f634d6a9c56046"
+		},
+		{
+			"backtrace" : 0,
+			"id" : "paho-mqtt3a::@b07d88f634d6a9c56046"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "QtInternalTargets"
+	},
+	"id" : "MQTTVersion_autogen_timestamp_deps::@b07d88f634d6a9c56046",
+	"isGeneratorProvided" : true,
+	"name" : "MQTTVersion_autogen_timestamp_deps",
+	"paths" : 
+	{
+		"build" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src",
+		"source" : "external/paho.mqtt.cpp/externals/paho.mqtt.c/src"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

@@ -1,0 +1,117 @@
+{
+	"BUILD_DIR" : "/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64Test_autogen",
+	"CMAKE_BINARY_DIR" : "/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src",
+	"CMAKE_EXECUTABLE" : "/opt/qt/Tools/CMake/bin/cmake",
+	"CMAKE_LIST_FILES" : 
+	[
+		"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeLists.txt",
+		"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/VersionInfo.h.in",
+		"/opt/qt/Tools/CMake/share/cmake-3.30/Modules/FindOpenSSL.cmake",
+		"/opt/qt/Tools/CMake/share/cmake-3.30/Modules/FindPkgConfig.cmake",
+		"/opt/qt/Tools/CMake/share/cmake-3.30/Modules/FindPackageHandleStandardArgs.cmake",
+		"/opt/qt/Tools/CMake/share/cmake-3.30/Modules/FindPackageMessage.cmake",
+		"/opt/qt/Tools/CMake/share/cmake-3.30/Modules/FindPackageHandleStandardArgs.cmake",
+		"/opt/qt/Tools/CMake/share/cmake-3.30/Modules/FindPackageMessage.cmake",
+		"/opt/qt/Tools/CMake/share/cmake-3.30/Modules/CMakePackageConfigHelpers.cmake",
+		"/opt/qt/Tools/CMake/share/cmake-3.30/Modules/WriteBasicConfigVersionFile.cmake",
+		"/opt/qt/Tools/CMake/share/cmake-3.30/Modules/BasicConfigVersion-SameMajorVersion.cmake.in"
+	],
+	"CMAKE_SOURCE_DIR" : "/home/ambj/Dropbox/esp/qtMQTT",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64Test_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "Base64Test_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64.h",
+			"MU",
+			"EWIEGA46WW/moc_Base64.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64Test_autogen/include",
+	"MOC_COMPILATION_FILE" : "/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64Test_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : [ "BASE64_TEST", "HIGH_PERFORMANCE=1", "UNIXSOCK=1", "_GNU_SOURCE" ],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/usr/include/c++/15",
+		"/usr/include/x86_64-linux-gnu/c++/15",
+		"/usr/include/c++/15/backward",
+		"/usr/lib/gcc/x86_64-linux-gnu/15/include",
+		"/usr/local/include",
+		"/usr/include/x86_64-linux-gnu",
+		"/usr/include"
+	],
+	"MOC_MACRO_NAMES" : 
+	[
+		"Q_OBJECT",
+		"Q_GADGET",
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT",
+		"Q_GADGET_EXPORT",
+		"Q_ENUM_NS"
+	],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/usr/lib/ccache/g++",
+		"-dM",
+		"-E",
+		"-c",
+		"/opt/qt/Tools/CMake/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64Test_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : 
+	[
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTVersion_autogen/mocs_compilation.cpp",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/common_obj_autogen/mocs_compilation.cpp",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/common_ssl_obj_autogen/mocs_compilation.cpp",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/paho-mqtt3a_autogen/mocs_compilation.cpp",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/paho-mqtt3as_autogen/mocs_compilation.cpp",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/paho-mqtt3c_autogen/mocs_compilation.cpp",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/paho-mqtt3cs_autogen/mocs_compilation.cpp"
+	],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 6,
+	"PARSE_CACHE_FILE" : "/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/Base64Test_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/opt/qt/6.12.0/gcc_64/libexec/moc",
+	"QT_UIC_EXECUTABLE" : "/opt/qt/6.12.0/gcc_64/libexec/uic",
+	"QT_VERSION_MAJOR" : 6,
+	"QT_VERSION_MINOR" : 12,
+	"SETTINGS_FILE" : "/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/CMakeFiles/Base64Test_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"/home/ambj/Dropbox/esp/qtMQTT/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/Base64.c",
+			"MU",
+			null
+		]
+	],
+	"UIC_OPTIONS" : [],
+	"UIC_SEARCH_PATHS" : [],
+	"UIC_SKIP" : 
+	[
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/MQTTVersion_autogen/mocs_compilation.cpp",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/common_obj_autogen/mocs_compilation.cpp",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/common_ssl_obj_autogen/mocs_compilation.cpp",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/paho-mqtt3a_autogen/mocs_compilation.cpp",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/paho-mqtt3as_autogen/mocs_compilation.cpp",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/paho-mqtt3c_autogen/mocs_compilation.cpp",
+		"/home/ambj/Dropbox/esp/qtMQTT/build/Desktop_Qt_6_12_0_Release/external/paho.mqtt.cpp/externals/paho.mqtt.c/src/paho-mqtt3cs_autogen/mocs_compilation.cpp"
+	],
+	"UIC_UI_FILES" : [],
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

@@ -1,0 +1,75 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"external/paho.mqtt.cpp/src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "paho-mqttpp3-shared_autogen_timestamp_deps::@297161c43b1f68de3788"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "QtInternalTargets"
+	},
+	"id" : "paho-mqttpp3-shared_autogen::@297161c43b1f68de3788",
+	"isGeneratorProvided" : true,
+	"name" : "paho-mqttpp3-shared_autogen",
+	"paths" : 
+	{
+		"build" : "external/paho.mqtt.cpp/src",
+		"source" : "external/paho.mqtt.cpp/src"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Qt_5_15_15_System_Release/external/paho.mqtt.cpp/src/CMakeFiles/paho-mqttpp3-shared_autogen",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Qt_5_15_15_System_Release/external/paho.mqtt.cpp/src/CMakeFiles/paho-mqttpp3-shared_autogen.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Qt_5_15_15_System_Release/external/paho.mqtt.cpp/src/paho-mqttpp3-shared_autogen/timestamp.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}
