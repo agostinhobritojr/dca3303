@@ -1,5 +1,6 @@
 #include "mainwindow.h"
 #include "ui_mainwindow.h"
+#include "colordialog.h"
 
 MainWindow::MainWindow(
   QWidget *parent)
@@ -47,5 +48,29 @@ MainWindow::~MainWindow()
 }
 
 void MainWindow::mudaCor(){
-  qDebug() << "chamou mudacor\n";
+  ColorDialog dialog;
+  int cor[3];
+  if(dialog.exec() == QDialog::Accepted){
+    cor[0] = dialog.getR();
+    cor[1] = dialog.getG();
+    cor[2] = dialog.getB();
+    ui->widgetPlotter->mudaCor(cor);
+    qDebug() << "apertou ok";
+  }
+  else{
+    qDebug() << "apertou cancel";
+  }
+//  qDebug() << "chamou mudacor\n";
 }
+
+
+
+
+
+
+
+
+
+
+
+

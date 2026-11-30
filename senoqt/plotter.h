@@ -8,6 +8,7 @@ class Plotter : public QWidget
   Q_OBJECT
 private:
   float a, freq, teta;
+    int back[3];
     float veloc;
 public:
   explicit Plotter(QWidget *parent = nullptr);
@@ -15,6 +16,7 @@ public:
   void timerEvent(QTimerEvent *e);
   void mousePressEvent(QMouseEvent *e);
   void mouseMoveEvent(QMouseEvent *e);
+  void mudaCor(int cor[]);
 
 public slots:
   void mudaAmplitude(int amp);

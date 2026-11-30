@@ -15,6 +15,7 @@ Plotter::Plotter(QWidget *parent)
   startTimer(50); // tempo em milisegundos
   // para rastrear o mouse o tempo inteiro
   setMouseTracking(true);
+  back[0] = 255; back[1]= 255; back[2] = 200;
 }
 
 void Plotter::paintEvent(QPaintEvent *e)
@@ -26,7 +27,7 @@ void Plotter::paintEvent(QPaintEvent *e)
   pen.setColor(QColor(0,0,255)); //(r,g,b)
   pen.setWidth(2);
 
-  brush.setColor(QColor(255,255,200));
+  brush.setColor(QColor(back[0], back[1], back[2]));
   brush.setStyle(Qt::SolidPattern);
 
   painter.setPen(pen);
@@ -74,6 +75,13 @@ void Plotter::mouseMoveEvent(QMouseEvent *e)
 {
   emit mudaX(e->pos().x());
   emit mudaY(e->pos().y());
+}
+
+void Plotter::mudaCor(int cor[]){
+  back[0] = cor[0];
+  back[1] = cor[1];
+  back[2] = cor[2];
+  repaint();
 }
 
 void Plotter::mudaAmplitude(int amp){
